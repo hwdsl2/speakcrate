@@ -17,12 +17,13 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 # Note: ffmpeg from Debian repos is licensed under LGPL 2.1+/GPL 2+.
 # See: https://ffmpeg.org/legal.html
 # Linux PyPI wheels include CUDA, so use the CPU index for both architectures.
+# PyTorch 2.16 removed torch.jit.script, still required by curated-transformers.
 RUN set -x \
     && apt-get update \
     && apt-get install -y --no-install-recommends build-essential ca-certificates cmake curl espeak-ng ffmpeg libsndfile1 \
     && python3 -m venv /opt/venv \
     && pip install --no-cache-dir --upgrade pip \
-    && pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu \
+    && pip install --no-cache-dir "torch<2.16" --index-url https://download.pytorch.org/whl/cpu \
     && pip install --no-cache-dir --uploaded-prior-to P7D \
          "kokoro>=0.9" \
          "misaki[ja]" \
@@ -34,7 +35,9 @@ RUN set -x \
     && apt-get purge -y build-essential cmake \
     && apt-get autoremove -y \
     && rm -rf /var/lib/apt/lists/* \
-    && python -c 'import torch; assert torch.version.cuda is None, torch.__version__; from kokoro import KPipeline' \
+    && python -c 'import torch; print("PyTorch", torch.__version__); \
+        assert torch.version.cuda is None, torch.__version__; \
+        from kokoro import KPipeline; import spacy; spacy.blank("en")' \
     && find /opt/venv -name '*.pyi' -delete \
     && { find /opt/venv -type d -name '__pycache__' -exec rm -rf {} + 2>/dev/null || true; } \
     && mkdir -p /var/lib/kokoro
