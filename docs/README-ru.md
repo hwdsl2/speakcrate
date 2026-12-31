@@ -24,7 +24,7 @@ SpeakCrate представляет собой API синтеза речи дл�
 
 **Попробовать онлайн:** [Открыть в Colab](https://selfhostedaistack.com/speakcrate-notebook) (Docker и локальная установка не требуются)
 
-Также доступен в составе [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack/blob/main/docs/README-ru.md), который развёртывает полный AI-стек на собственном сервере одной командой.
+**Также доступно:** [ScribeCrate](https://github.com/hwdsl2/scribecrate/blob/main/docs/README-ru.md) для расшифровки аудиозаписей, [ScribeCrate Live](https://github.com/hwdsl2/scribecrate-live/blob/main/docs/README-ru.md) для распознавания речи в реальном времени и [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack/blob/main/docs/README-ru.md) для создания голосового помощника.
 
 > 📘 **The Self-Hosted AI Builder’s Guide** показывает, как настроить этот сервис и подключить его к другим инструментам ИИ в собственной инфраструктуре. **Электронная книга сейчас за $0.99** ([Kindle](https://books2read.com/aiguide?store=amazon) и [Google Play](https://books2read.com/aiguide?store=google)) · [Книга в мягкой обложке](https://books2read.com/aiguide?store=amazon-paperback&format=PAPERBACK)
 
