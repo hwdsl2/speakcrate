@@ -8,8 +8,6 @@
 
 SpeakCrate 是一個自託管的文字轉語音 API，由 [Kokoro](https://github.com/hexgrad/kokoro) 提供支援。它提供與 OpenAI 相容的語音合成端點、多語言語音和串流音訊輸出。可使用 Docker 在 CPU 或 NVIDIA GPU 上部署。映像基於 Debian（python:3.12-slim）。
 
-> 本專案原名為 `docker-kokoro`，由 [hwdsl2](https://github.com/hwdsl2) 維護。Docker 映像名稱仍為 `hwdsl2/kokoro-server`。
-
 **功能特性：**
 
 - **相容 OpenAI 的 API：** 透過 `POST /v1/audio/speech` 接收相容的 OpenAI SDK 與應用程式發出的文字轉語音請求。
