@@ -22,7 +22,7 @@ SpeakCrate is a self-hosted text-to-speech API powered by [Kokoro](https://githu
 
 **Try it online:** [Open in Colab](https://selfhostedaistack.com/speakcrate-notebook) (no Docker or local installation required)
 
-**Also available:** [ScribeCrate](https://github.com/hwdsl2/scribecrate) for transcribing recordings, [ScribeCrate Live](https://github.com/hwdsl2/scribecrate-live) for real-time speech-to-text, and [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack) for building a voice assistant.
+**Also available:** [ScribeCrate](https://github.com/hwdsl2/scribecrate) for transcribing recordings ([featured on Linus Tech Tips](https://www.youtube.com/watch?v=zjON__Yeak0&t=169s)), [ScribeCrate Live](https://github.com/hwdsl2/scribecrate-live) for real-time speech-to-text, and [Self-Hosted AI Stack](https://github.com/hwdsl2/self-hosted-ai-stack) for building a voice assistant.
 
 > 📘 **The Self-Hosted AI Builder’s Guide** shows how to configure this service and connect it to other self-hosted AI tools. **Ebook now $0.99** on [Kindle](https://books2read.com/aiguide?store=amazon) and [Google Play](https://books2read.com/aiguide?store=google) · [Paperback](https://books2read.com/aiguide?store=amazon-paperback&format=PAPERBACK)
 
